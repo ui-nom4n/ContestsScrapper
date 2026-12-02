@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "contest_id": "codeforces-2286",
+    "name": "Kotlin Heroes: Practice 15",
+    "platform": "codeforces",
+    "start_time": "2026-12-01T14:30:00.000Z",
+    "duration": 604800,
+    "url": "https://codeforces.com/contest/2286",
+    "status": "ongoing",
+    "tags": [],
+    "scraped_at": "2026-12-02T01:07:19.731Z",
+    "updated_at": "2026-12-02T01:07:19.731Z"
+  }
+]
