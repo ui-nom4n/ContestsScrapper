@@ -1,17 +1,5 @@
 [
   {
-    "contest_id": "codeforces-2294",
-    "name": "Codeforces Round 1139 (Div. 2)",
-    "platform": "codeforces",
-    "start_time": "2026-12-05T14:35:00.000Z",
-    "duration": 7200,
-    "url": "https://codeforces.com/contest/2294",
-    "status": "ongoing",
-    "tags": [],
-    "scraped_at": "2026-12-05T15:10:56.009Z",
-    "updated_at": "2026-12-05T15:10:56.009Z"
-  },
-  {
     "contest_id": "codeforces-2286",
     "name": "Kotlin Heroes: Practice 15",
     "platform": "codeforces",
@@ -20,7 +8,7 @@
     "url": "https://codeforces.com/contest/2286",
     "status": "ongoing",
     "tags": [],
-    "scraped_at": "2026-12-05T15:10:56.009Z",
-    "updated_at": "2026-12-05T15:10:56.009Z"
+    "scraped_at": "2026-12-05T23:48:22.678Z",
+    "updated_at": "2026-12-05T23:48:22.678Z"
   }
 ]
