@@ -1,14 +1,14 @@
 [
   {
-    "contest_id": "codeforces-2286",
-    "name": "Kotlin Heroes: Practice 15",
+    "contest_id": "codeforces-2291",
+    "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
     "platform": "codeforces",
-    "start_time": "2026-12-01T14:30:00.000Z",
-    "duration": 604800,
-    "url": "https://codeforces.com/contest/2286",
+    "start_time": "2026-12-08T11:00:00.000Z",
+    "duration": 1209600,
+    "url": "https://codeforces.com/contest/2291",
     "status": "ongoing",
     "tags": [],
-    "scraped_at": "2026-12-08T01:13:02.450Z",
-    "updated_at": "2026-12-08T01:13:02.450Z"
+    "scraped_at": "2026-12-08T17:37:23.504Z",
+    "updated_at": "2026-12-08T17:37:23.504Z"
   }
 ]
