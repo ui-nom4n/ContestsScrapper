@@ -8,8 +8,8 @@
     "url": "https://codeforces.com/contest/2297",
     "status": "upcoming",
     "tags": [],
-    "scraped_at": "2026-12-11T08:50:58.126Z",
-    "updated_at": "2026-12-11T08:50:58.126Z"
+    "scraped_at": "2026-12-12T05:01:50.688Z",
+    "updated_at": "2026-12-12T05:01:50.688Z"
   },
   {
     "contest_id": "codeforces-2293",
@@ -20,8 +20,8 @@
     "url": "https://codeforces.com/contest/2293",
     "status": "upcoming",
     "tags": [],
-    "scraped_at": "2026-12-11T08:50:58.126Z",
-    "updated_at": "2026-12-11T08:50:58.126Z"
+    "scraped_at": "2026-12-12T05:01:50.688Z",
+    "updated_at": "2026-12-12T05:01:50.688Z"
   },
   {
     "contest_id": "codeforces-2296",
@@ -32,26 +32,14 @@
     "url": "https://codeforces.com/contest/2296",
     "status": "upcoming",
     "tags": [],
-    "scraped_at": "2026-12-11T08:50:58.126Z",
-    "updated_at": "2026-12-11T08:50:58.126Z"
+    "scraped_at": "2026-12-12T05:01:50.688Z",
+    "updated_at": "2026-12-12T05:01:50.688Z"
   },
   {
-    "contest_id": "codeforces-2295",
-    "name": "Codeforces Round 1140 (Div. 3)",
-    "platform": "codeforces",
-    "start_time": "2026-12-11T14:35:00.000Z",
-    "duration": 8100,
-    "url": "https://codeforces.com/contest/2295",
-    "status": "upcoming",
-    "tags": [],
-    "scraped_at": "2026-12-11T08:50:58.126Z",
-    "updated_at": "2026-12-11T08:50:58.126Z"
-  },
-  {
-    "contest_id": "leetcode-1796979057753",
+    "contest_id": "leetcode-1797051710366",
     "name": "LeetCode Biweekly Contest 125",
     "platform": "leetcode",
-    "start_time": "2026-12-12T08:50:57.753Z",
+    "start_time": "2026-12-13T05:01:50.366Z",
     "duration": 5400,
     "url": "https://leetcode.com/contest/",
     "status": "upcoming",
@@ -60,14 +48,14 @@
       "algorithms"
     ],
     "poster": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.753Z",
-    "updated_at": "2026-12-11T08:50:57.753Z"
+    "scraped_at": "2026-12-12T05:01:50.366Z",
+    "updated_at": "2026-12-12T05:01:50.366Z"
   },
   {
-    "contest_id": "hackerrank-1796979057753",
+    "contest_id": "hackerrank-1797051710366",
     "name": "HackerRank HackFest 2026",
     "platform": "hackerrank",
-    "start_time": "2026-12-16T08:50:57.753Z",
+    "start_time": "2026-12-17T05:01:50.366Z",
     "duration": 172800,
     "url": "https://hackerrank.com/contests",
     "status": "upcoming",
@@ -76,14 +64,14 @@
       "hiring"
     ],
     "poster": "https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.753Z",
-    "updated_at": "2026-12-11T08:50:57.753Z"
+    "scraped_at": "2026-12-12T05:01:50.366Z",
+    "updated_at": "2026-12-12T05:01:50.366Z"
   },
   {
-    "contest_id": "codechef-1796979057753",
+    "contest_id": "codechef-1797051710366",
     "name": "CodeChef Starters 150",
     "platform": "codechef",
-    "start_time": "2026-12-14T08:50:57.753Z",
+    "start_time": "2026-12-15T05:01:50.366Z",
     "duration": 7200,
     "url": "https://codechef.com/contests",
     "status": "upcoming",
@@ -92,14 +80,14 @@
       "rated"
     ],
     "poster": "https://images.unsplash.com/photo-1623479322729-28b25c16b011?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.753Z",
-    "updated_at": "2026-12-11T08:50:57.753Z"
+    "scraped_at": "2026-12-12T05:01:50.366Z",
+    "updated_at": "2026-12-12T05:01:50.366Z"
   },
   {
-    "contest_id": "atcoder-1796979057753",
+    "contest_id": "atcoder-1797051710366",
     "name": "AtCoder Beginner Contest 400",
     "platform": "atcoder",
-    "start_time": "2026-12-25T08:50:57.753Z",
+    "start_time": "2026-12-26T05:01:50.366Z",
     "duration": 7200,
     "url": "https://atcoder.jp/contests",
     "status": "upcoming",
@@ -108,14 +96,14 @@
       "beginner"
     ],
     "poster": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.753Z",
-    "updated_at": "2026-12-11T08:50:57.753Z"
+    "scraped_at": "2026-12-12T05:01:50.366Z",
+    "updated_at": "2026-12-12T05:01:50.366Z"
   },
   {
     "contest_id": "codepk-2025-mock",
     "name": "codePK 2025 Regional Qualifier",
     "platform": "codepk",
-    "start_time": "2026-12-18T08:50:57.753Z",
+    "start_time": "2026-12-19T05:01:50.366Z",
     "duration": 10800,
     "url": "https://cwpakistan.com/codepk-2025",
     "status": "upcoming",
@@ -128,14 +116,14 @@
     "region": "pakistan",
     "university": "FAST-NUCES Lahore",
     "poster": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.753Z",
-    "updated_at": "2026-12-11T08:50:57.753Z"
+    "scraped_at": "2026-12-12T05:01:50.366Z",
+    "updated_at": "2026-12-12T05:01:50.366Z"
   },
   {
-    "contest_id": "nust-1796979057753",
+    "contest_id": "nust-1797051710366",
     "name": "NUST Coding Marathon",
     "platform": "codepk",
-    "start_time": "2026-12-21T08:50:57.753Z",
+    "start_time": "2026-12-22T05:01:50.366Z",
     "duration": 18000,
     "url": "https://nust.edu.pk/hackathon",
     "status": "upcoming",
@@ -146,14 +134,14 @@
     "region": "pakistan",
     "university": "NUST Islamabad",
     "poster": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.753Z",
-    "updated_at": "2026-12-11T08:50:57.753Z"
+    "scraped_at": "2026-12-12T05:01:50.366Z",
+    "updated_at": "2026-12-12T05:01:50.366Z"
   },
   {
-    "contest_id": "iba-1796979057753",
+    "contest_id": "iba-1797051710366",
     "name": "IBA Speed Programming",
     "platform": "codepk",
-    "start_time": "2026-12-13T08:50:57.753Z",
+    "start_time": "2026-12-14T05:01:50.366Z",
     "duration": 7200,
     "url": "https://iba.edu.pk/speed-prog",
     "status": "upcoming",
@@ -164,14 +152,14 @@
     "region": "pakistan",
     "university": "IBA Karachi",
     "poster": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.753Z",
-    "updated_at": "2026-12-11T08:50:57.753Z"
+    "scraped_at": "2026-12-12T05:01:50.366Z",
+    "updated_at": "2026-12-12T05:01:50.366Z"
   },
   {
-    "contest_id": "social-media-mock-1796979057761",
+    "contest_id": "social-media-mock-1797051710374",
     "name": "Hackathon ACM Student Chapter",
     "platform": "facebook_group",
-    "start_time": "2026-12-15T08:50:57.761Z",
+    "start_time": "2026-12-16T05:01:50.374Z",
     "duration": 43200,
     "url": "https://facebook.com/events/1234567890",
     "status": "upcoming",
@@ -182,7 +170,7 @@
     ],
     "region": "pakistan",
     "poster": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80",
-    "scraped_at": "2026-12-11T08:50:57.761Z",
-    "updated_at": "2026-12-11T08:50:57.761Z"
+    "scraped_at": "2026-12-12T05:01:50.374Z",
+    "updated_at": "2026-12-12T05:01:50.374Z"
   }
 ]
